@@ -1,5 +1,75 @@
 [
   {
+    "id": "S034:b6ae9816b75a6377",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S034",
+    "candidate_id": "RG",
+    "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
+    "observed_at": "2026-12-01T09:58:19+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S032:dbdd38b8bafbc644",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2026-12-01T09:58:19+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S028:d24878bde044c792",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S028",
+    "candidate_id": "MLP",
+    "url": "https://z5pdobgufn.rassemblementnational.fr/22-mesures",
+    "observed_at": "2026-12-01T09:58:19+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S011:09fe66ce62cbb4bf",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S011",
+    "candidate_id": "EP",
+    "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
+    "observed_at": "2026-12-01T09:58:19+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S010:09fe66ce62cbb4bf",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S010",
+    "candidate_id": "EP",
+    "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+    "observed_at": "2026-12-01T09:58:19+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S009:7eb45ca11e510245",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S009",
+    "candidate_id": "DL",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+    "observed_at": "2026-12-01T09:58:19+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S006:27171fc26a0faa13",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/",
+    "observed_at": "2026-12-01T09:58:19+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "suggest:7090fb85c7d51057",
     "type": "new_page_suggestion",
     "status": "a_verifier",
