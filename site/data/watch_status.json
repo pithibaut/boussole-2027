@@ -1,11 +1,91 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-02T09:48:30+00:00",
+  "last_run_at": "2026-12-04T06:46:39+00:00",
   "sources_total": 36,
-  "ok": 31,
-  "errors": 5,
+  "ok": 30,
+  "errors": 6,
   "changes": 10,
   "recent_changes": [
+    {
+      "type": "changed",
+      "candidate_id": "BR",
+      "candidate_name": "Bruno Retailleau",
+      "source_id": "S004",
+      "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "DB",
+      "candidate_name": "Delphine Batho",
+      "source_id": "S006",
+      "url": "https://www.delphinebatho.fr/",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "DL",
+      "candidate_name": "David Lisnard",
+      "source_id": "S009",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "EZ",
+      "candidate_name": "Éric Zemmour",
+      "source_id": "S012",
+      "url": "https://www.ericzemmour.fr/identite",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "EZ",
+      "candidate_name": "Éric Zemmour",
+      "source_id": "S013",
+      "url": "https://www.ericzemmour.fr/instruction",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "EZ",
+      "candidate_name": "Éric Zemmour",
+      "source_id": "S014",
+      "url": "https://www.ericzemmour.fr/priorites",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S018",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "MT",
+      "candidate_name": "Marine Tondelier",
+      "source_id": "S030",
+      "url": "https://marinetondelier.fr/livrets-thematiques",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S032",
+      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+      "observed_at": "2026-12-04T06:46:39+00:00"
+    },
     {
       "type": "changed",
       "candidate_id": "DB",
@@ -125,86 +205,6 @@
       "source_id": "S028",
       "url": "https://z5pdobgufn.rassemblementnational.fr/22-mesures",
       "observed_at": "2026-12-01T09:58:19+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-01T09:58:19+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "RG",
-      "candidate_name": "Raphaël Glucksmann",
-      "source_id": "S034",
-      "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
-      "observed_at": "2026-12-01T09:58:19+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-11-30T08:58:06+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "FRO",
-      "candidate_name": "Fabien Roussel",
-      "source_id": "S017",
-      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
-      "observed_at": "2026-11-30T08:58:06+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-11-30T08:58:06+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-11-29T08:23:43+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-11-29T08:23:43+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-11-28T08:22:23+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EZ",
-      "candidate_name": "Éric Zemmour",
-      "source_id": "S012",
-      "url": "https://www.ericzemmour.fr/identite",
-      "observed_at": "2026-11-28T08:22:23+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EZ",
-      "candidate_name": "Éric Zemmour",
-      "source_id": "S013",
-      "url": "https://www.ericzemmour.fr/instruction",
-      "observed_at": "2026-11-28T08:22:23+00:00"
     }
   ],
   "note": "Changements de pages détectés automatiquement ; aucune position politique publiée sans validation."
