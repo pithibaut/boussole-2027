@@ -1,5 +1,95 @@
 [
   {
+    "id": "S034:378c5aedec3ff575",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S034",
+    "candidate_id": "RG",
+    "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S033:a692d656981831bf",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S033",
+    "candidate_id": "NP",
+    "url": "https://www.republique-souveraine.fr/natacha-polony-2027/",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S032:8f6cd5bd5526e2c2",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "suggest:a54c01cc404f645a",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/communiques",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:3ace6a1cb2c41755",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/actualites",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:61d50196d75fdd42",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/projet",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "S031:d829b569fb9ff0b7",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S006:eaead7bb104e1782",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S004:1a2328d244d00503",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S004",
+    "candidate_id": "BR",
+    "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+    "observed_at": "2026-12-05T16:24:38+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S032:2ed1efcdeceff35d",
     "type": "source_change",
     "status": "a_verifier",
