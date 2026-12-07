@@ -1,11 +1,35 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-06T16:24:41+00:00",
+  "last_run_at": "2026-12-07T20:48:29+00:00",
   "sources_total": 36,
   "ok": 30,
   "errors": 6,
   "changes": 3,
   "recent_changes": [
+    {
+      "type": "changed",
+      "candidate_id": "DB",
+      "candidate_name": "Delphine Batho",
+      "source_id": "S006",
+      "url": "https://www.delphinebatho.fr/",
+      "observed_at": "2026-12-07T20:48:29+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-07T20:48:29+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S032",
+      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+      "observed_at": "2026-12-07T20:48:29+00:00"
+    },
     {
       "type": "changed",
       "candidate_id": "DB",
@@ -180,30 +204,6 @@
       "candidate_name": "Éric Zemmour",
       "source_id": "S013",
       "url": "https://www.ericzemmour.fr/instruction",
-      "observed_at": "2026-12-02T09:48:30+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EZ",
-      "candidate_name": "Éric Zemmour",
-      "source_id": "S014",
-      "url": "https://www.ericzemmour.fr/priorites",
-      "observed_at": "2026-12-02T09:48:30+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S019",
-      "url": "https://attalpresident.fr/programme",
-      "observed_at": "2026-12-02T09:48:30+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "JLM",
-      "candidate_name": "Jean-Luc Mélenchon",
-      "source_id": "S020",
-      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
       "observed_at": "2026-12-02T09:48:30+00:00"
     }
   ],
