@@ -1,11 +1,67 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-07T20:48:29+00:00",
+  "last_run_at": "2026-12-08T19:34:27+00:00",
   "sources_total": 36,
-  "ok": 30,
-  "errors": 6,
-  "changes": 3,
+  "ok": 31,
+  "errors": 5,
+  "changes": 7,
   "recent_changes": [
+    {
+      "type": "changed",
+      "candidate_id": "BR",
+      "candidate_name": "Bruno Retailleau",
+      "source_id": "S003",
+      "url": "https://www.avecretailleau.fr/projet/faq",
+      "observed_at": "2026-12-08T19:34:27+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "BR",
+      "candidate_name": "Bruno Retailleau",
+      "source_id": "S004",
+      "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+      "observed_at": "2026-12-08T19:34:27+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "DB",
+      "candidate_name": "Delphine Batho",
+      "source_id": "S006",
+      "url": "https://www.delphinebatho.fr/",
+      "observed_at": "2026-12-08T19:34:27+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S018",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+      "observed_at": "2026-12-08T19:34:27+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-08T19:34:27+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "JLM",
+      "candidate_name": "Jean-Luc Mélenchon",
+      "source_id": "S020",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+      "observed_at": "2026-12-08T19:34:27+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-08T19:34:27+00:00"
+    },
     {
       "type": "changed",
       "candidate_id": "DB",
@@ -149,62 +205,6 @@
       "source_id": "S014",
       "url": "https://www.ericzemmour.fr/priorites",
       "observed_at": "2026-12-04T06:46:39+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S018",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
-      "observed_at": "2026-12-04T06:46:39+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S019",
-      "url": "https://attalpresident.fr/programme",
-      "observed_at": "2026-12-04T06:46:39+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "MT",
-      "candidate_name": "Marine Tondelier",
-      "source_id": "S030",
-      "url": "https://marinetondelier.fr/livrets-thematiques",
-      "observed_at": "2026-12-04T06:46:39+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-04T06:46:39+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-12-02T09:48:30+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EZ",
-      "candidate_name": "Éric Zemmour",
-      "source_id": "S012",
-      "url": "https://www.ericzemmour.fr/identite",
-      "observed_at": "2026-12-02T09:48:30+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EZ",
-      "candidate_name": "Éric Zemmour",
-      "source_id": "S013",
-      "url": "https://www.ericzemmour.fr/instruction",
-      "observed_at": "2026-12-02T09:48:30+00:00"
     }
   ],
   "note": "Changements de pages détectés automatiquement ; aucune position politique publiée sans validation."
