@@ -1,11 +1,67 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-11T00:15:30+00:00",
+  "last_run_at": "2026-12-12T00:33:38+00:00",
   "sources_total": 36,
   "ok": 32,
   "errors": 4,
-  "changes": 6,
+  "changes": 7,
   "recent_changes": [
+    {
+      "type": "changed",
+      "candidate_id": "DL",
+      "candidate_name": "David Lisnard",
+      "source_id": "S009",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+      "observed_at": "2026-12-12T00:33:38+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "FRO",
+      "candidate_name": "Fabien Roussel",
+      "source_id": "S017",
+      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
+      "observed_at": "2026-12-12T00:33:38+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S018",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+      "observed_at": "2026-12-12T00:33:38+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-12T00:33:38+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "JLM",
+      "candidate_name": "Jean-Luc Mélenchon",
+      "source_id": "S021",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+      "observed_at": "2026-12-12T00:33:38+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-12T00:33:38+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S032",
+      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+      "observed_at": "2026-12-12T00:33:38+00:00"
+    },
     {
       "type": "changed",
       "candidate_id": "DB",
@@ -149,62 +205,6 @@
       "source_id": "S032",
       "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
       "observed_at": "2026-12-07T20:48:29+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-12-06T16:24:41+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-06T16:24:41+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-06T16:24:41+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "BR",
-      "candidate_name": "Bruno Retailleau",
-      "source_id": "S004",
-      "url": "https://www.avecretailleau.fr/projet/theme/institutions",
-      "observed_at": "2026-12-05T16:24:38+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-12-05T16:24:38+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-05T16:24:38+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-05T16:24:38+00:00"
     }
   ],
   "note": "Changements de pages détectés automatiquement ; aucune position politique publiée sans validation."
