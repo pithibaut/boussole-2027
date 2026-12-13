@@ -1,5 +1,95 @@
 [
   {
+    "id": "S032:6e1f05bbeb5f05bc",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S031:69b13bcb33b4ea7a",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "suggest:969169ef89522730",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S030",
+    "candidate_id": "MT",
+    "url": "https://marinetondelier.fr/nos-propositions",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "S030:49118558c75c2c32",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S030",
+    "candidate_id": "MT",
+    "url": "https://marinetondelier.fr/livrets-thematiques",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S029:9837ddab61eb0c35",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S029",
+    "candidate_id": "MT",
+    "url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S019:0204afcff533e53d",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S019",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S009:bbd5d6831b17f596",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S009",
+    "candidate_id": "DL",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S006:640206314d4f4b8b",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S004:1203ab606f633dfc",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S004",
+    "candidate_id": "BR",
+    "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+    "observed_at": "2026-12-13T22:54:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S032:29710c0905086d51",
     "type": "source_change",
     "status": "a_verifier",
