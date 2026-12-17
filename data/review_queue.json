@@ -1,5 +1,75 @@
 [
   {
+    "id": "S036:bbd6cf8057139c15",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S036",
+    "candidate_id": "XB",
+    "url": "https://www.nousfrance.fr/2026/07/rencontres-economiques-daix-il-faut-une-republique-des-territoires-et-un-mandat-unique-pour-xavier-bertrand-la-provence/",
+    "observed_at": "2026-12-17T14:25:07+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S035:f091bad934433691",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S035",
+    "candidate_id": "XB",
+    "url": "https://www.nousfrance.fr/2026/03/lettre-aux-maires-de-xavier-bertrand/",
+    "observed_at": "2026-12-17T14:25:07+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S032:c76c7a9f8a659fd7",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2026-12-17T14:25:07+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S031:d115271afa958b64",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2026-12-17T14:25:07+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S014:72f07aa888ce41e0",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S014",
+    "candidate_id": "EZ",
+    "url": "https://www.ericzemmour.fr/priorites",
+    "observed_at": "2026-12-17T14:25:07+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S013:72f07aa888ce41e0",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S013",
+    "candidate_id": "EZ",
+    "url": "https://www.ericzemmour.fr/instruction",
+    "observed_at": "2026-12-17T14:25:07+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S012:72f07aa888ce41e0",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S012",
+    "candidate_id": "EZ",
+    "url": "https://www.ericzemmour.fr/identite",
+    "observed_at": "2026-12-17T14:25:07+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S034:ada888a0b1cc5365",
     "type": "source_change",
     "status": "a_verifier",
