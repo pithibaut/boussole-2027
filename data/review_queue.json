@@ -1,5 +1,75 @@
 [
   {
+    "id": "S034:ebf2075d404fc0a0",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S034",
+    "candidate_id": "RG",
+    "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
+    "observed_at": "2026-12-19T13:17:12+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S032:f846b335d707c63c",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2026-12-19T13:17:12+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S031:312960db739a186e",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2026-12-19T13:17:12+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S019:f1731b5d696b0689",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S019",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme",
+    "observed_at": "2026-12-19T13:17:12+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "suggest:1b0d1d52ecbcf5b9",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S018",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme/thematiques/economie",
+    "observed_at": "2026-12-19T13:17:12+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:0d52c91b98bfee2a",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S018",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme/thematiques/finances-publiques",
+    "observed_at": "2026-12-19T13:17:12+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "S018:01354322282f0a29",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S018",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+    "observed_at": "2026-12-19T13:17:12+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S033:2e7b11230afb478d",
     "type": "source_change",
     "status": "a_verifier",

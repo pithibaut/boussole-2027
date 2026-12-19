@@ -1,11 +1,51 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-18T13:56:57+00:00",
+  "last_run_at": "2026-12-19T13:17:12+00:00",
   "sources_total": 36,
-  "ok": 30,
-  "errors": 6,
-  "changes": 8,
+  "ok": 32,
+  "errors": 4,
+  "changes": 5,
   "recent_changes": [
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S018",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+      "observed_at": "2026-12-19T13:17:12+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-19T13:17:12+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-19T13:17:12+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S032",
+      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+      "observed_at": "2026-12-19T13:17:12+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "RG",
+      "candidate_name": "Raphaël Glucksmann",
+      "source_id": "S034",
+      "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
+      "observed_at": "2026-12-19T13:17:12+00:00"
+    },
     {
       "type": "changed",
       "candidate_id": "EP",
@@ -164,46 +204,6 @@
       "candidate_name": "Éric Zemmour",
       "source_id": "S013",
       "url": "https://www.ericzemmour.fr/instruction",
-      "observed_at": "2026-12-16T17:59:43+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EZ",
-      "candidate_name": "Éric Zemmour",
-      "source_id": "S014",
-      "url": "https://www.ericzemmour.fr/priorites",
-      "observed_at": "2026-12-16T17:59:43+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "FRO",
-      "candidate_name": "Fabien Roussel",
-      "source_id": "S017",
-      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
-      "observed_at": "2026-12-16T17:59:43+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-16T17:59:43+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-16T17:59:43+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "RG",
-      "candidate_name": "Raphaël Glucksmann",
-      "source_id": "S034",
-      "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais",
       "observed_at": "2026-12-16T17:59:43+00:00"
     }
   ],
