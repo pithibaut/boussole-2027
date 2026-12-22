@@ -1,5 +1,35 @@
 [
   {
+    "id": "S032:866a14eb7e69da69",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2026-12-22T15:01:39+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S031:c4d4ef237f636c1e",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2026-12-22T15:01:39+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S018:f62dc82a7d80b571",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S018",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+    "observed_at": "2026-12-22T15:01:39+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S032:33653eb6234c9016",
     "type": "source_change",
     "status": "a_verifier",
