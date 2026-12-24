@@ -1,11 +1,51 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-23T14:56:03+00:00",
+  "last_run_at": "2026-12-24T14:52:59+00:00",
   "sources_total": 36,
   "ok": 32,
   "errors": 4,
-  "changes": 9,
+  "changes": 5,
   "recent_changes": [
+    {
+      "type": "changed",
+      "candidate_id": "DB",
+      "candidate_name": "Delphine Batho",
+      "source_id": "S006",
+      "url": "https://www.delphinebatho.fr/",
+      "observed_at": "2026-12-24T14:52:59+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "DL",
+      "candidate_name": "David Lisnard",
+      "source_id": "S009",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+      "observed_at": "2026-12-24T14:52:59+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-24T14:52:59+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-24T14:52:59+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S032",
+      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+      "observed_at": "2026-12-24T14:52:59+00:00"
+    },
     {
       "type": "changed",
       "candidate_id": "DB",
@@ -165,46 +205,6 @@
       "source_id": "S031",
       "url": "https://natachapolony2027.fr/",
       "observed_at": "2026-12-20T13:26:07+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-20T13:26:07+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S018",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
-      "observed_at": "2026-12-19T13:17:12+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S019",
-      "url": "https://attalpresident.fr/programme",
-      "observed_at": "2026-12-19T13:17:12+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-19T13:17:12+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-19T13:17:12+00:00"
     }
   ],
   "note": "Changements de pages détectés automatiquement ; aucune position politique publiée sans validation."
