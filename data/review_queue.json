@@ -1,5 +1,45 @@
 [
   {
+    "id": "S031:60a685979233d82f",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2026-12-29T15:49:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S019:0f992e73cb8b9bc3",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S019",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme",
+    "observed_at": "2026-12-29T15:49:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S006:4ce026257cdc1a19",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/",
+    "observed_at": "2026-12-29T15:49:05+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "suggest:7b098b0547eedd00",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S002",
+    "candidate_id": "BR",
+    "url": "https://republicains.fr/actualites/",
+    "observed_at": "2026-12-29T15:49:05+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
     "id": "suggest:98a9e804f3b15bcc",
     "type": "new_page_suggestion",
     "status": "a_verifier",
@@ -3456,46 +3496,6 @@
     "source_id": "S007",
     "candidate_id": "DB",
     "url": "https://www.generationecologie.fr/sinformer/nos-positions/nos-actualites/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:7cd743e38a3b3539",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S003",
-    "candidate_id": "BR",
-    "url": "https://www.avecretailleau.fr/projet/theme/travail",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:a38ae8c1fe1906ff",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S003",
-    "candidate_id": "BR",
-    "url": "https://www.avecretailleau.fr/candidat",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:382a0104f985ca32",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S003",
-    "candidate_id": "BR",
-    "url": "https://www.avecretailleau.fr/projet",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:063a2d2fe5376412",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S002",
-    "candidate_id": "BR",
-    "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
     "observed_at": "2026-11-01T16:25:36+00:00",
     "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
   }
