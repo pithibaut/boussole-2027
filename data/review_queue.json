@@ -1,5 +1,115 @@
 [
   {
+    "id": "S032:740701e62c003c11",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S031:71f5371877d674a5",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S019:70b623b6ccca29f1",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S019",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "suggest:a9ef76b3e7c71efa",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S018",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/actualites",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:9ab266cda1444d72",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S009",
+    "candidate_id": "DL",
+    "url": "https://www.unenouvelleenergie.fr/actualites/",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:bd664d54d5bfa56c",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S009",
+    "candidate_id": "DL",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:695855d70d195049",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S007",
+    "candidate_id": "DB",
+    "url": "https://www.generationecologie.fr/sinformer/nos-positions/nos-communiques/",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:e627ac15e786c187",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S007",
+    "candidate_id": "DB",
+    "url": "https://www.generationecologie.fr/sinformer/nos-positions/nos-actualites/",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:e758da8f184e55ff",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/je-vous-souhaite-un-autre-avenir-des-2027/",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "S006:29700f1fca4b6bb8",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S004:fc0c2a3a88b33594",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S004",
+    "candidate_id": "BR",
+    "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+    "observed_at": "2026-12-31T15:20:25+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S031:7c69587d9927bc76",
     "type": "source_change",
     "status": "a_verifier",
@@ -3386,116 +3496,6 @@
     "source_id": "S028",
     "candidate_id": "MLP",
     "url": "https://z5pdobgufn.rassemblementnational.fr/communiques",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:a24f943e58b43606",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S028",
-    "candidate_id": "MLP",
-    "url": "https://z5pdobgufn.rassemblementnational.fr/programme-patriotes-pour-leurope",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:475fa3c0cba12ceb",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S027",
-    "candidate_id": "MLP",
-    "url": "https://www.rassemblementnational.fr/communiques/agences-europeennes-les-patriotes-avaient-raison",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:b16f91e677857744",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S027",
-    "candidate_id": "MLP",
-    "url": "https://www.rassemblementnational.fr/communiques/elargissement-les-risques-sont-connus-mais-bruxelles-sobstine",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:88a681084c6fd184",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S027",
-    "candidate_id": "MLP",
-    "url": "https://www.rassemblementnational.fr/documents/202406-programme.pdf",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:cf076577fb36a1b4",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S024",
-    "candidate_id": "KB",
-    "url": "https://www.karimbouamrane2027.org/output/pdf/manifeste-karim-bouamrane-2027-v2.pdf",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:159e31754a48cd37",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S020",
-    "candidate_id": "JLM",
-    "url": "https://melenchon2027.fr/programme/plans-thematiques/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:b62b0e29b4b83ee1",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S020",
-    "candidate_id": "JLM",
-    "url": "https://melenchon2027.fr/programme/decouvrir/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:0f10585fab0d4980",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S020",
-    "candidate_id": "JLM",
-    "url": "https://melenchon2027.fr/programme/laec/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:8a2698a6f9cac314",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S019",
-    "candidate_id": "GA",
-    "url": "https://attalpresident.fr/programme/travail-salaires",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:bbc8412d3b4822b1",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S019",
-    "candidate_id": "GA",
-    "url": "https://attalpresident.fr/programme/education",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:8e78e539a9687fe6",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S018",
-    "candidate_id": "GA",
-    "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
     "observed_at": "2026-11-01T16:25:36+00:00",
     "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
   }
