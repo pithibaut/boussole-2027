@@ -1,5 +1,105 @@
 [
   {
+    "id": "S031:276a778ea6e7b2f0",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "suggest:a24f943e58b43606",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S028",
+    "candidate_id": "MLP",
+    "url": "https://z5pdobgufn.rassemblementnational.fr/programme-patriotes-pour-leurope",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:cf076577fb36a1b4",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S024",
+    "candidate_id": "KB",
+    "url": "https://www.karimbouamrane2027.org/output/pdf/manifeste-karim-bouamrane-2027-v2.pdf",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "S019:21cbdeb95068f440",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S019",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S018:a77ebd01259d87c6",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S018",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S014:0ae408a005ce6c3a",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S014",
+    "candidate_id": "EZ",
+    "url": "https://www.ericzemmour.fr/priorites",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S013:0ae408a005ce6c3a",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S013",
+    "candidate_id": "EZ",
+    "url": "https://www.ericzemmour.fr/instruction",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S012:0ae408a005ce6c3a",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S012",
+    "candidate_id": "EZ",
+    "url": "https://www.ericzemmour.fr/identite",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S009:931f797828071034",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S009",
+    "candidate_id": "DL",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S006:73b0b2a69ceac709",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/",
+    "observed_at": "2027-01-01T15:51:48+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S032:740701e62c003c11",
     "type": "source_change",
     "status": "a_verifier",
@@ -3396,106 +3496,6 @@
     "source_id": "S033",
     "candidate_id": "NP",
     "url": "https://www.republique-souveraine.fr/tag/actualites/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:c989771216149ad4",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S032",
-    "candidate_id": "NP",
-    "url": "https://www.npolony.fr/communiques",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:6223357a4389b824",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S032",
-    "candidate_id": "NP",
-    "url": "https://www.npolony.fr/actualites",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:1857c8b66705b8d5",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S031",
-    "candidate_id": "NP",
-    "url": "https://natachapolony2027.fr/actualites/pourquoi-nous-devons-agir",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:1e2698d4a51a4aa6",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S030",
-    "candidate_id": "MT",
-    "url": "https://marinetondelier.fr/s/Livret-sante-environnementale.pdf",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:8b65534d7fbefff1",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S030",
-    "candidate_id": "MT",
-    "url": "https://marinetondelier.fr/s/Livret-montagne.pdf",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:0205a2be9ec9a68b",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S030",
-    "candidate_id": "MT",
-    "url": "https://marinetondelier.fr/le-programme",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:fa37cf7f6befe586",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S029",
-    "candidate_id": "MT",
-    "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:5e0c67b1ef9d4067",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S029",
-    "candidate_id": "MT",
-    "url": "https://lesecologistes.fr/share/page/6ImK65GKUnvibm33WGkjkj/projet",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:db7c5de9352e3050",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S028",
-    "candidate_id": "MLP",
-    "url": "https://z5pdobgufn.rassemblementnational.fr/documents/202406-programme.pdf",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:f815d013569d09ee",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S028",
-    "candidate_id": "MLP",
-    "url": "https://z5pdobgufn.rassemblementnational.fr/communiques",
     "observed_at": "2026-11-01T16:25:36+00:00",
     "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
   }

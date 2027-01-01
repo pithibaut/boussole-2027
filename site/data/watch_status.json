@@ -1,202 +1,50 @@
 {
   "schema": 1,
-  "last_run_at": "2026-12-31T15:20:25+00:00",
+  "last_run_at": "2027-01-01T15:51:48+00:00",
   "sources_total": 36,
   "ok": 28,
   "errors": 8,
-  "changes": 5,
+  "changes": 8,
   "recent_changes": [
     {
       "type": "changed",
-      "candidate_id": "BR",
-      "candidate_name": "Bruno Retailleau",
-      "source_id": "S004",
-      "url": "https://www.avecretailleau.fr/projet/theme/institutions",
-      "observed_at": "2026-12-31T15:20:25+00:00"
-    },
-    {
-      "type": "changed",
       "candidate_id": "DB",
       "candidate_name": "Delphine Batho",
       "source_id": "S006",
       "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-12-31T15:20:25+00:00"
+      "observed_at": "2027-01-01T15:51:48+00:00"
     },
     {
       "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S019",
-      "url": "https://attalpresident.fr/programme",
-      "observed_at": "2026-12-31T15:20:25+00:00"
+      "candidate_id": "DL",
+      "candidate_name": "David Lisnard",
+      "source_id": "S009",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+      "observed_at": "2027-01-01T15:51:48+00:00"
     },
     {
       "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-31T15:20:25+00:00"
+      "candidate_id": "EZ",
+      "candidate_name": "Éric Zemmour",
+      "source_id": "S012",
+      "url": "https://www.ericzemmour.fr/identite",
+      "observed_at": "2027-01-01T15:51:48+00:00"
     },
     {
       "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-31T15:20:25+00:00"
+      "candidate_id": "EZ",
+      "candidate_name": "Éric Zemmour",
+      "source_id": "S013",
+      "url": "https://www.ericzemmour.fr/instruction",
+      "observed_at": "2027-01-01T15:51:48+00:00"
     },
     {
       "type": "changed",
-      "candidate_id": "BR",
-      "candidate_name": "Bruno Retailleau",
-      "source_id": "S004",
-      "url": "https://www.avecretailleau.fr/projet/theme/institutions",
-      "observed_at": "2026-12-30T15:14:31+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-12-30T15:14:31+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "FRO",
-      "candidate_name": "Fabien Roussel",
-      "source_id": "S017",
-      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
-      "observed_at": "2026-12-30T15:14:31+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S019",
-      "url": "https://attalpresident.fr/programme",
-      "observed_at": "2026-12-30T15:14:31+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-30T15:14:31+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "DB",
-      "candidate_name": "Delphine Batho",
-      "source_id": "S006",
-      "url": "https://www.delphinebatho.fr/",
-      "observed_at": "2026-12-29T15:49:05+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S019",
-      "url": "https://attalpresident.fr/programme",
-      "observed_at": "2026-12-29T15:49:05+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-29T15:49:05+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "FRO",
-      "candidate_name": "Fabien Roussel",
-      "source_id": "S017",
-      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
-      "observed_at": "2026-12-28T17:53:23+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-28T17:53:23+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S032",
-      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-      "observed_at": "2026-12-28T17:53:23+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S033",
-      "url": "https://www.republique-souveraine.fr/natacha-polony-2027/",
-      "observed_at": "2026-12-28T17:53:23+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "GA",
-      "candidate_name": "Gabriel Attal",
-      "source_id": "S019",
-      "url": "https://attalpresident.fr/programme",
-      "observed_at": "2026-12-27T14:37:21+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-27T14:37:21+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "FRO",
-      "candidate_name": "Fabien Roussel",
-      "source_id": "S017",
-      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
-      "observed_at": "2026-12-26T14:13:36+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S031",
-      "url": "https://natachapolony2027.fr/",
-      "observed_at": "2026-12-26T14:13:36+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "NP",
-      "candidate_name": "Natacha Polony",
-      "source_id": "S033",
-      "url": "https://www.republique-souveraine.fr/natacha-polony-2027/",
-      "observed_at": "2026-12-26T14:13:36+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EP",
-      "candidate_name": "Édouard Philippe",
-      "source_id": "S010",
-      "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
-      "observed_at": "2026-12-25T14:49:53+00:00"
-    },
-    {
-      "type": "changed",
-      "candidate_id": "EP",
-      "candidate_name": "Édouard Philippe",
-      "source_id": "S011",
-      "url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
-      "observed_at": "2026-12-25T14:49:53+00:00"
+      "candidate_id": "EZ",
+      "candidate_name": "Éric Zemmour",
+      "source_id": "S014",
+      "url": "https://www.ericzemmour.fr/priorites",
+      "observed_at": "2027-01-01T15:51:48+00:00"
     },
     {
       "type": "changed",
@@ -204,7 +52,159 @@
       "candidate_name": "Gabriel Attal",
       "source_id": "S018",
       "url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
-      "observed_at": "2026-12-25T14:49:53+00:00"
+      "observed_at": "2027-01-01T15:51:48+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2027-01-01T15:51:48+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2027-01-01T15:51:48+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "BR",
+      "candidate_name": "Bruno Retailleau",
+      "source_id": "S004",
+      "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+      "observed_at": "2026-12-31T15:20:25+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "DB",
+      "candidate_name": "Delphine Batho",
+      "source_id": "S006",
+      "url": "https://www.delphinebatho.fr/",
+      "observed_at": "2026-12-31T15:20:25+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-31T15:20:25+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-31T15:20:25+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S032",
+      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+      "observed_at": "2026-12-31T15:20:25+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "BR",
+      "candidate_name": "Bruno Retailleau",
+      "source_id": "S004",
+      "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+      "observed_at": "2026-12-30T15:14:31+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "DB",
+      "candidate_name": "Delphine Batho",
+      "source_id": "S006",
+      "url": "https://www.delphinebatho.fr/",
+      "observed_at": "2026-12-30T15:14:31+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "FRO",
+      "candidate_name": "Fabien Roussel",
+      "source_id": "S017",
+      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
+      "observed_at": "2026-12-30T15:14:31+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-30T15:14:31+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-30T15:14:31+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "DB",
+      "candidate_name": "Delphine Batho",
+      "source_id": "S006",
+      "url": "https://www.delphinebatho.fr/",
+      "observed_at": "2026-12-29T15:49:05+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "GA",
+      "candidate_name": "Gabriel Attal",
+      "source_id": "S019",
+      "url": "https://attalpresident.fr/programme",
+      "observed_at": "2026-12-29T15:49:05+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-29T15:49:05+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "FRO",
+      "candidate_name": "Fabien Roussel",
+      "source_id": "S017",
+      "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
+      "observed_at": "2026-12-28T17:53:23+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S031",
+      "url": "https://natachapolony2027.fr/",
+      "observed_at": "2026-12-28T17:53:23+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S032",
+      "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+      "observed_at": "2026-12-28T17:53:23+00:00"
+    },
+    {
+      "type": "changed",
+      "candidate_id": "NP",
+      "candidate_name": "Natacha Polony",
+      "source_id": "S033",
+      "url": "https://www.republique-souveraine.fr/natacha-polony-2027/",
+      "observed_at": "2026-12-28T17:53:23+00:00"
     }
   ],
   "note": "Changements de pages détectés automatiquement ; aucune position politique publiée sans validation."
