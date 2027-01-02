@@ -1,5 +1,125 @@
 [
   {
+    "id": "suggest:c989771216149ad4",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/communiques",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:6223357a4389b824",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/actualites",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "S032:b7e3483d93126d53",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S032",
+    "candidate_id": "NP",
+    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S031:67687295c05e7594",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S031",
+    "candidate_id": "NP",
+    "url": "https://natachapolony2027.fr/",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "suggest:fa37cf7f6befe586",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S029",
+    "candidate_id": "MT",
+    "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:5e0c67b1ef9d4067",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S029",
+    "candidate_id": "MT",
+    "url": "https://lesecologistes.fr/share/page/6ImK65GKUnvibm33WGkjkj/projet",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:db7c5de9352e3050",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S028",
+    "candidate_id": "MLP",
+    "url": "https://z5pdobgufn.rassemblementnational.fr/documents/202406-programme.pdf",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "suggest:f815d013569d09ee",
+    "type": "new_page_suggestion",
+    "status": "a_verifier",
+    "source_id": "S028",
+    "candidate_id": "MLP",
+    "url": "https://z5pdobgufn.rassemblementnational.fr/communiques",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
+  },
+  {
+    "id": "S019:5f76a45ef47a9775",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S019",
+    "candidate_id": "GA",
+    "url": "https://attalpresident.fr/programme",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S017:a33db2e902333d3a",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S017",
+    "candidate_id": "FRO",
+    "url": "https://www.pcf.fr/face_explosion_des_prix_le_gouvernement_doit_declarer_l_etat_d_urgence_energetique",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S006:7910448260d80597",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S006",
+    "candidate_id": "DB",
+    "url": "https://www.delphinebatho.fr/",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
+    "id": "S004:fe0dea4e84f9e4a6",
+    "type": "source_change",
+    "status": "a_verifier",
+    "source_id": "S004",
+    "candidate_id": "BR",
+    "url": "https://www.avecretailleau.fr/projet/theme/institutions",
+    "observed_at": "2027-01-02T14:34:52+00:00",
+    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
+  },
+  {
     "id": "S031:276a778ea6e7b2f0",
     "type": "source_change",
     "status": "a_verifier",
@@ -3377,126 +3497,6 @@
     "candidate_id": "DB",
     "url": "https://www.delphinebatho.fr/actualites/",
     "observed_at": "2026-11-04T08:25:51+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:9e83406d4fffd3f0",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S006",
-    "candidate_id": "DB",
-    "url": "https://www.delphinebatho.fr/priorites/",
-    "observed_at": "2026-11-04T08:25:51+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "S006:71b4c80cdb79d74d",
-    "type": "source_change",
-    "status": "a_verifier",
-    "source_id": "S006",
-    "candidate_id": "DB",
-    "url": "https://www.delphinebatho.fr/",
-    "observed_at": "2026-11-04T08:25:51+00:00",
-    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
-  },
-  {
-    "id": "S027:9a5febf8d0242f25",
-    "type": "source_change",
-    "status": "a_verifier",
-    "source_id": "S027",
-    "candidate_id": "MLP",
-    "url": "https://www.rassemblementnational.fr/",
-    "observed_at": "2026-11-03T08:26:13+00:00",
-    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
-  },
-  {
-    "id": "S023:8de44d4ec2cccb2d",
-    "type": "source_change",
-    "status": "a_verifier",
-    "source_id": "S023",
-    "candidate_id": "JLM",
-    "url": "https://programme.lafranceinsoumise.fr/wp-content/uploads/2024/02/Livret_UP_21_EMPLOI_web-ok.pdf",
-    "observed_at": "2026-11-03T08:26:13+00:00",
-    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
-  },
-  {
-    "id": "S009:dab44fac3e61811f",
-    "type": "source_change",
-    "status": "a_verifier",
-    "source_id": "S009",
-    "candidate_id": "DL",
-    "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
-    "observed_at": "2026-11-03T08:26:13+00:00",
-    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
-  },
-  {
-    "id": "suggest:85d8b111b8e19fdb",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S004",
-    "candidate_id": "BR",
-    "url": "https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et",
-    "observed_at": "2026-11-03T08:26:13+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "S032:10c5db39a3fd8f9d",
-    "type": "source_change",
-    "status": "a_verifier",
-    "source_id": "S032",
-    "candidate_id": "NP",
-    "url": "https://www.npolony.fr/videos?v=47N0nqMEuJE",
-    "observed_at": "2026-11-02T08:32:19+00:00",
-    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
-  },
-  {
-    "id": "S027:764fdabd2d279b41",
-    "type": "source_change",
-    "status": "a_verifier",
-    "source_id": "S027",
-    "candidate_id": "MLP",
-    "url": "https://www.rassemblementnational.fr/",
-    "observed_at": "2026-11-02T08:32:19+00:00",
-    "instructions": "Comparer le texte avant/après ; vérifier l’auteur, la date, la nuance et la question concernée. Ne pas coder automatiquement une réponse."
-  },
-  {
-    "id": "suggest:c52df71a6e7d3b89",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S035",
-    "candidate_id": "XB",
-    "url": "https://www.nousfrance.fr/les-actualites/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:4bf9ac544330f806",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S034",
-    "candidate_id": "RG",
-    "url": "https://place-publique.eu/pages/69jA2SKIG5udlNX7wI3dmc/le-projet",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:0421ebcb5ebf5726",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S033",
-    "candidate_id": "NP",
-    "url": "https://www.republique-souveraine.fr/tag/communiques/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
-    "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
-  },
-  {
-    "id": "suggest:9590c625a55e0214",
-    "type": "new_page_suggestion",
-    "status": "a_verifier",
-    "source_id": "S033",
-    "candidate_id": "NP",
-    "url": "https://www.republique-souveraine.fr/tag/actualites/",
-    "observed_at": "2026-11-01T16:25:36+00:00",
     "instructions": "Page candidate à contrôler avant de l’ajouter au registre. Ne pas traiter comme position politique."
   }
 ]
